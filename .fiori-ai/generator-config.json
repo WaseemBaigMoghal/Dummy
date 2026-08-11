@@ -1,0 +1,32 @@
+{
+    "version": "0.2",
+    "floorplan": "FE_LROP",
+    "project": {
+        "name": "customer-loyalty-rewards",
+        "targetFolder": "/home/user/projects/CAPSTONE",
+        "title": "Customer Loyalty Rewards",
+        "description": "Manage customers, transactions, and redemptions in the loyalty and rewards program",
+        "ui5Version": "1.136.0",
+        "localUI5Version": "1.82.2",
+        "sapux": true
+    },
+    "service": {
+        "servicePath": "/service/cAPSTONE/",
+        "capService": {
+            "projectPath": "/home/user/projects/CAPSTONE",
+            "serviceName": "cAPSTONESrv",
+            "serviceCdsPath": "srv/service.cds"
+        }
+    },
+    "entityConfig": {
+        "mainEntity": {
+            "entityName": "Customers"
+        },
+        "generateLROPAnnotations": true
+    },
+    "projectTemplateType": "LIST_REPORT_OBJECT_PAGE",
+    "telemetryData": {
+        "generationSourceName": "AI Headless",
+        "generationSourceVersion": "1.30.0"
+    }
+}

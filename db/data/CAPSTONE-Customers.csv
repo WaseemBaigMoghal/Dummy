@@ -1,0 +1,6 @@
+ID;customerID;name;email;totalPoints;tier;createdAt;createdBy;modifiedAt;modifiedBy
+269d49e3-de44-4d08-ad48-4aabad06f277;CUST001;Alice Johnson;alice.johnson@example.com;1200;Gold;2021-06-27T14:52:23Z;admin;2021-06-27T14:52:23Z;admin
+872facb3-d5e9-46ae-bb81-6a6d6649df80;CUST002;Bob Smith;bob.smith@example.com;800;Silver;2021-06-27T14:52:23Z;admin;2021-06-27T14:52:23Z;admin
+7bf1fc90-bba7-42eb-9055-a5173254d38a;CUST003;Charlie Brown;charlie.brown@example.com;450;Bronze;2021-06-27T14:52:23Z;admin;2021-06-27T14:52:23Z;admin
+9adcdb49-9c6b-4917-a323-31ae296c8bdc;CUST004;Diana Prince;diana.prince@example.com;1500;Gold;2021-06-27T14:52:23Z;admin;2021-06-27T14:52:23Z;admin
+e027f8eb-1a10-4e96-b229-44ed9c3e1c8f;CUST005;Ethan Hunt;ethan.hunt@example.com;300;Bronze;2021-06-27T14:52:23Z;admin;2021-06-27T14:52:23Z;admin

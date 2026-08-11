@@ -1,0 +1,6 @@
+ID;redeemID;pointsUsed;redeemDate;remarks;customer_ID;createdAt;createdBy;modifiedAt;modifiedBy
+269d49e3-de44-4d08-ad48-4aabad06f277;REDEEM001;300;2021-06-27;Gift Card Redemption;e027f8eb-1a10-4e96-b229-44ed9c3e1c8f;2021-06-27T14:52:23Z;admin;2021-06-27T14:52:23Z;admin
+872facb3-d5e9-46ae-bb81-6a6d6649df80;REDEEM002;400;2021-06-27;Discount Voucher;7bf1fc90-bba7-42eb-9055-a5173254d38a;2021-06-27T14:52:23Z;admin;2021-06-27T14:52:23Z;admin
+7bf1fc90-bba7-42eb-9055-a5173254d38a;REDEEM003;500;2021-06-27;Cashback Redemption;872facb3-d5e9-46ae-bb81-6a6d6649df80;2021-06-27T14:52:23Z;admin;2021-06-27T14:52:23Z;admin
+9adcdb49-9c6b-4917-a323-31ae296c8bdc;REDEEM004;600;2021-06-27;Store Credit;269d49e3-de44-4d08-ad48-4aabad06f277;2021-06-27T14:52:23Z;admin;2021-06-27T14:52:23Z;admin
+e027f8eb-1a10-4e96-b229-44ed9c3e1c8f;REDEEM005;200;2021-06-27;Loyalty Points Redemption;9adcdb49-9c6b-4917-a323-31ae296c8bdc;2021-06-27T14:52:23Z;admin;2021-06-27T14:52:23Z;admin
