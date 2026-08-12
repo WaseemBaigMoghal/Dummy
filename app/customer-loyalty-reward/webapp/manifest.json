@@ -1,18 +1,14 @@
 {
   "_version": "1.86.0",
-
   "sap.app": {
     "id": "customerloyaltyrewards",
     "type": "application",
     "i18n": "i18n/i18n.properties",
-
     "applicationVersion": {
       "version": "0.0.1"
     },
-
     "title": "{{appTitle}}",
     "description": "{{appDescription}}",
-
     "dataSources": {
       "mainService": {
         "uri": "/service/cAPSTONE/",
@@ -26,7 +22,6 @@
 
   "sap.ui": {
     "technology": "UI5",
-
     "deviceTypes": {
       "desktop": true,
       "tablet": true,
@@ -35,20 +30,14 @@
   },
 
   "sap.ui5": {
-
-    "rootView": {
-      "viewName": "customerloyaltyrewards.dashboard.App",
-      "type": "XML",
-      "async": true,
-      "id": "app"
-    },
+    "flexEnabled": true,
 
     "dependencies": {
       "minUI5Version": "1.151.0",
-
       "libs": {
         "sap.m": {},
-        "sap.ui.core": {}
+        "sap.ui.core": {},
+        "sap.f": {}
       }
     },
 
@@ -58,10 +47,8 @@
     },
 
     "models": {
-
       "i18n": {
         "type": "sap.ui.model.resource.ResourceModel",
-
         "settings": {
           "bundleName": "customerloyaltyrewards.i18n.i18n"
         }
@@ -70,7 +57,6 @@
       "": {
         "dataSource": "mainService",
         "preload": true,
-
         "settings": {
           "operationMode": "Server",
           "autoExpandSelect": true,
@@ -79,12 +65,18 @@
       }
     },
 
-    "routing": {
+    "rootView": {
+      "viewName": "customerloyaltyrewards.view.App",
+      "type": "XML",
+      "async": true,
+      "id": "App"
+    },
 
+    "routing": {
       "config": {
         "routerClass": "sap.m.routing.Router",
         "viewType": "XML",
-        "viewPath": "customerloyaltyrewards.dashboard",
+        "viewPath": "customerloyaltyrewards.view",
         "controlId": "app",
         "controlAggregation": "pages",
         "async": true
@@ -100,8 +92,7 @@
 
       "targets": {
         "Dashboard": {
-          "viewName": "Dashboard",
-          "viewId": "Dashboard"
+          "viewName": "Dashboard"
         }
       }
     }

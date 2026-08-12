@@ -1,0 +1,172 @@
+<mvc:View
+    controllerName="customerloyaltyrewards.controller.Dashboard"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page
+        title="Customer Loyalty &amp; Rewards"
+        showHeader="true">
+
+        <content>
+
+            <VBox
+                class="sapUiMediumMargin">
+
+                <Title
+                    text="Customer Loyalty Rewards Dashboard"
+                    level="H1"/>
+
+                <Text
+                    text="Customer loyalty management overview"
+                    class="sapUiSmallMarginBottom"/>
+
+
+                <!-- KPI CARDS -->
+
+                <HBox
+                    wrap="Wrap"
+                    justifyContent="SpaceAround"
+                    class="sapUiMediumMarginTop">
+
+                    <GenericTile
+                        header="TOTAL CUSTOMERS"
+                        subheader="Registered Customers"
+                        class="sapUiSmallMargin">
+
+                        <TileContent>
+                            <NumericContent
+                                value="{dashboard>/customerCount}"
+                                icon="sap-icon://customer"
+                                valueColor="Good"/>
+                        </TileContent>
+
+                    </GenericTile>
+
+
+                    <GenericTile
+                        header="TRANSACTIONS"
+                        subheader="Total Transactions"
+                        class="sapUiSmallMargin">
+
+                        <TileContent>
+                            <NumericContent
+                                value="{dashboard>/transactionCount}"
+                                icon="sap-icon://sales-order"
+                                valueColor="Good"/>
+                        </TileContent>
+
+                    </GenericTile>
+
+
+                    <GenericTile
+                        header="TOTAL POINTS"
+                        subheader="Customer Points"
+                        class="sapUiSmallMargin">
+
+                        <TileContent>
+                            <NumericContent
+                                value="{dashboard>/totalPoints}"
+                                icon="sap-icon://favorite"
+                                valueColor="Good"/>
+                        </TileContent>
+
+                    </GenericTile>
+
+
+                    <GenericTile
+                        header="REDEEMED POINTS"
+                        subheader="Points Used"
+                        class="sapUiSmallMargin">
+
+                        <TileContent>
+                            <NumericContent
+                                value="{dashboard>/redeemedPoints}"
+                                icon="sap-icon://money-bills"
+                                valueColor="Critical"/>
+                        </TileContent>
+
+                    </GenericTile>
+
+                </HBox>
+
+
+                <!-- MANAGEMENT -->
+
+                <Panel
+                    headerText="Management"
+                    class="sapUiMediumMarginTop">
+
+                    <HBox
+                        wrap="Wrap"
+                        justifyContent="SpaceAround">
+
+                        <GenericTile
+                            header="Customers"
+                            subheader="View Customers"
+                            class="sapUiSmallMargin">
+
+                            <TileContent>
+                                <ImageContent
+                                    src="sap-icon://customer"/>
+                            </TileContent>
+
+                        </GenericTile>
+
+
+                        <GenericTile
+                            header="Transactions"
+                            subheader="View Transactions"
+                            class="sapUiSmallMargin">
+
+                            <TileContent>
+                                <ImageContent
+                                    src="sap-icon://sales-order"/>
+                            </TileContent>
+
+                        </GenericTile>
+
+
+                        <GenericTile
+                            header="Redemptions"
+                            subheader="View Redemptions"
+                            class="sapUiSmallMargin">
+
+                            <TileContent>
+                                <ImageContent
+                                    src="sap-icon://money-bills"/>
+                            </TileContent>
+
+                        </GenericTile>
+
+                    </HBox>
+
+                </Panel>
+
+
+                <!-- QUICK ACTIONS -->
+
+                <Panel
+                    headerText="Quick Actions"
+                    class="sapUiMediumMarginTop">
+
+                    <HBox
+                        justifyContent="Center"
+                        wrap="Wrap">
+
+                        <Button
+                            text="Refresh Dashboard"
+                            icon="sap-icon://refresh"
+                            press=".onRefresh"
+                            class="sapUiSmallMargin"/>
+
+                    </HBox>
+
+                </Panel>
+
+            </VBox>
+
+        </content>
+
+    </Page>
+
+</mvc:View>

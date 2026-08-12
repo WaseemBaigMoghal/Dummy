@@ -1,0 +1,80 @@
+<mvc:View
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <App id="mainApp">
+
+        <pages>
+
+            <Page title="Customer Loyalty Rewards">
+
+                <content>
+
+                    <VBox class="sapUiMediumMargin">
+
+                        <Title
+                            text="Customer Loyalty Rewards Dashboard"
+                            level="H1"/>
+
+                        <HBox
+                            wrap="Wrap"
+                            justifyContent="SpaceAround"
+                            class="sapUiMediumMarginTop">
+
+                            <GenericTile
+                                header="Customers"
+                                subheader="Total Customers"
+                                class="sapUiSmallMargin">
+                                <TileContent>
+                                    <NumericContent
+                                        value="100"
+                                        icon="sap-icon://customer"/>
+                                </TileContent>
+                            </GenericTile>
+
+                            <GenericTile
+                                header="Rewards"
+                                subheader="Available Rewards"
+                                class="sapUiSmallMargin">
+                                <TileContent>
+                                    <NumericContent
+                                        value="50"
+                                        icon="sap-icon://gift"/>
+                                </TileContent>
+                            </GenericTile>
+
+                            <GenericTile
+                                header="Points"
+                                subheader="Total Points"
+                                class="sapUiSmallMargin">
+                                <TileContent>
+                                    <NumericContent
+                                        value="2500"
+                                        icon="sap-icon://favorite"/>
+                                </TileContent>
+                            </GenericTile>
+
+                            <GenericTile
+                                header="Redemptions"
+                                subheader="Completed Redemptions"
+                                class="sapUiSmallMargin">
+                                <TileContent>
+                                    <NumericContent
+                                        value="25"
+                                        icon="sap-icon://money-bills"/>
+                                </TileContent>
+                            </GenericTile>
+
+                        </HBox>
+
+                    </VBox>
+
+                </content>
+
+            </Page>
+
+        </pages>
+
+    </App>
+
+</mvc:View>
