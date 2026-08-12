@@ -1,31 +1,32 @@
 ## Application Details
 |               |
 | ------------- |
-|**Generation Date and Time**<br>Tue Aug 11 2026 07:40:44 GMT+0000 (Coordinated Universal Time)|
+|**Generation Date and Time**<br>Wed Aug 12 2026 13:46:16 GMT+0000 (Coordinated Universal Time)|
 |**App Generator**<br>SAP Fiori Application Generator|
 |**App Generator Version**<br>1.30.0|
-|**Generation Platform**<br>CLI|
+|**Generation Platform**<br>SAP Business Application Studio|
 |**Template Used**<br>List Report Page V4|
 |**Service Type**<br>Local CAP|
 |**Service URL**<br>http://localhost:4004/service/cAPSTONE/|
-|**Module Name**<br>customer-loyalty-rewards|
+|**Module Name**<br>customer-loyalty-reward|
 |**Application Title**<br>Customer Loyalty Rewards|
-|**Namespace**<br>|
+|**Namespace**<br>customerloyaltyrewards|
 |**UI5 Theme**<br>sap_horizon|
-|**UI5 Version**<br>1.136.0|
+|**UI5 Version**<br>1.151.0|
 |**Enable TypeScript**<br>False|
 |**Add Eslint configuration**<br>True, see https://www.npmjs.com/package/@sap-ux/eslint-plugin-fiori-tools#rules for the eslint rules.|
 |**Main Entity**<br>Customers|
+|**Navigation Entity**<br>None|
 
-## customer-loyalty-rewards
+## customer-loyalty-reward
 
-Manage customers, transactions, and redemptions in the loyalty and rewards program
+An SAP Fiori application.
 
 ### Starting the generated app
 
 -   This app has been generated using the SAP Fiori tools - App Generator, as part of the SAP Fiori tools suite.  To launch the generated app, start your CAP project:  and navigate to the following location in your browser:
 
-http://localhost:4004/customer-loyalty-rewards/webapp/index.html
+http://localhost:4004/customerloyaltyrewards.customerloyaltyreward/index.html
 
 #### Pre-requisites:
 

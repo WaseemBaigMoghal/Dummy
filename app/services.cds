@@ -1,2 +1,3 @@
 
-using from './customer-loyalty-rewards/annotations';
+
+using from './customer-loyalty-reward/annotations';

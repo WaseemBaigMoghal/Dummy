@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <title>Customer Loyalty & Rewards Management</title>
+
+    <style>
+        html,
+        body,
+        #content {
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+        }
+    </style>
+
+    <script
+        id="sap-ui-bootstrap"
+        src="https://sapui5.hana.ondemand.com/1.151.0/resources/sap-ui-core.js"
+        data-sap-ui-theme="sap_horizon"
+        data-sap-ui-compatVersion="edge"
+        data-sap-ui-async="true"
+        data-sap-ui-resourceroots='{
+            "customerloyaltyrewards": "./"
+        }'>
+    </script>
+
+    <script>
+        sap.ui.getCore().attachInit(function () {
+            sap.ui.require([
+                "sap/ui/core/ComponentContainer"
+            ], function (ComponentContainer) {
+
+                var container = new ComponentContainer({
+                    name: "customerloyaltyrewards",
+                    height: "100%",
+                    width: "100%",
+                    async: true
+                });
+
+                container.placeAt("content");
+            });
+        });
+    </script>
+
+</head>
+
+<body class="sapUiBody sapUiSizeCompact">
+
+    <div id="content"></div>
+
+</body>
+
+</html>
